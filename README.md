@@ -1,3 +1,30 @@
-# `moldea`
+![moldea — Structure context. Align behavior. Ship with confidence.](assets/cover.png)
 
-@TODO
+# `moldea` on GitHub
+
+This repository holds the public organization profile and shared presentation assets for [`moldea`](https://moldea.ai).
+
+Looking for the source code? Start with the [`moldea` Agent Skill](https://github.com/moldea-ai/skill) or the [packages](https://github.com/moldea-ai/packages). The [organization profile](https://github.com/moldea-ai) introduces the project and links to its documentation.
+
+## Repository contents
+
+| Path                                     | Purpose                                                           |
+| ---------------------------------------- | ----------------------------------------------------------------- |
+| [`profile/README.md`](profile/README.md) | The introduction shown on the public GitHub organization profile. |
+| [`assets/cover.png`](assets/cover.png)   | The shared cover image used by both README files.                 |
+| [`README.md`](README.md)                 | The guide to this repository and maintaining its content.         |
+
+## Maintain the docs
+
+- Edit [`profile/README.md`](profile/README.md) to update the public introduction, project links, or getting-started guidance.
+- Write the brand as lowercase `moldea`, use plain language, and keep the profile concise.
+- Keep setup and product descriptions consistent with the owning repositories. Link to their documentation for versions, compatibility, and detailed instructions.
+- Preview both README files and check links and image rendering before merging changes to `main`. These are Markdown documents with no build step.
+
+GitHub displays `profile/README.md` on the organization's public Overview page. See [GitHub's organization profile documentation](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile) for how it works.
+
+## Cover image
+
+The cover is copied from [`packages/projects/core/cover.png`](https://github.com/moldea-ai/packages/blob/main/projects/core/cover.png). A local copy keeps these docs independent of changes to that repository's asset paths.
+
+The organization profile uses an absolute image URL so the cover can load from the organization page as well as the repository. If you move or rename it, update the image references in both README files.
