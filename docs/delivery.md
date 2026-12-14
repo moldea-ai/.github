@@ -13,7 +13,11 @@ Preview the [repository README](../README.md) and the [organization profile](../
 
 ## main
 
-Open a pull request from the reviewed `development` branch to `main`. Check the complete diff and confirm that the head still matches the reviewed commit. Verify the pull request checks before merging. Confirm the merge commit on remote `main` and verify the [public profile](https://github.com/moldea-ai) and its [cover image](https://raw.githubusercontent.com/moldea-ai/.github/main/assets/cover.png) against that revision.
+Open a pull request from `development` to `main`. Review the complete diff, confirm that the pull request head matches the reviewed commit and verify that GitHub reports the pull request as mergeable.
+
+This repository currently has no automated pull request checks. When none are configured, you can merge after the review above even if GitHub reports no checks. If checks are configured, wait for all of them to pass on the reviewed commit before merging.
+
+Confirm the merge commit on remote `main` and verify the [public profile](https://github.com/moldea-ai) and its [cover image](https://raw.githubusercontent.com/moldea-ai/.github/main/assets/cover.png) against that revision.
 
 ## Verification and cleanup
 
