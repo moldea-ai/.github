@@ -1,4 +1,4 @@
-![moldea — Structure context. Align behavior. Ship with confidence.](https://raw.githubusercontent.com/moldea-ai/.github/main/assets/cover.png)
+![moldea. Keeping project context and code aligned.](https://raw.githubusercontent.com/moldea-ai/.github/main/assets/cover.png)
 
 # `moldea`
 
