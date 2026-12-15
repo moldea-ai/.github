@@ -9,7 +9,7 @@ The default stop is `development`. The agent handles both stops in order. A requ
 
 ## development
 
-Preview the [repository README](../README.md) and the [organization profile](../profile/README.md). Verify the links and check that both cover images render. Review the complete change, sign and sign off the commit, then push the reviewed work to `development`. Confirm that `origin/development` contains the reviewed commit.
+Preview the [repository README](../README.md) and the [organization profile](../profile/README.md). Run `node scripts/brand/check.mjs` to verify the [shared cover](../README.md#cover-image). Verify the links and check that both cover images render. Review the complete change, sign and sign off the commit, then push the reviewed work to `development`. Confirm that `origin/development` contains the reviewed commit.
 
 ## main
 
