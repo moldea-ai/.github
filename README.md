@@ -16,6 +16,7 @@ Looking for the source code? Start with the [`moldea` Agent Skill](https://githu
 
 ## Maintain the docs
 
+- Follow [Task delivery](docs/delivery.md) to submit changes to `development`, promote them to `main` and verify the published profile.
 - Edit [`profile/README.md`](profile/README.md) to update the public introduction, project links, or getting-started guidance.
 - Write the brand as lowercase `moldea`, use plain language, and keep the profile concise.
 - Keep setup and product descriptions consistent with the owning repositories. Link to their documentation for versions, compatibility, and detailed instructions.
@@ -25,6 +26,6 @@ GitHub displays `profile/README.md` on the organization's public Overview page. 
 
 ## Cover image
 
-The cover is copied from [`packages/projects/core/cover.png`](https://github.com/moldea-ai/packages/blob/main/projects/core/cover.png). A local copy keeps these docs independent of changes to that repository's asset paths.
+The 1730 × 909 cover is a copy of `open-graph/ogimage.png` from the private `moldea-ai/moldea-assets` repository. Copy the approved export to [`assets/cover.png`](assets/cover.png) so both README files can display it from this public repository.
 
 The organization profile uses an absolute image URL so the cover can load from the organization page as well as the repository. If you move or rename it, update the image references in both README files.
